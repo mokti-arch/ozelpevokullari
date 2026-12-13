@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hayat Bilgisi Testleri · Öğretmen Paneli – Özel PEV Okulları</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef8ff;--card:#fff;--ink:#22324a;--soft:#5d6f88;--acc:#2f8cff;--accd:#1d64c4;--sun:#ffd75e;--line:#d6e7f7;--g:#dff6e8;--gt:#17804a;--y:#fff3c4;--yt:#8a6200;--r:#ffe2df;--rt:#b3261e}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121a28;--card:#1c2638;--ink:#eef4ff;--soft:#a9b8d0;--acc:#5aa6ff;--accd:#2f6fc4;--sun:#6b5412;--line:#2c3a52;--g:#173a28;--gt:#7fe0a6;--y:#3d3410;--yt:#ffd75e;--r:#43201d;--rt:#ff9a91}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.1;margin:0}
+button,select,input{font:inherit;color:inherit}
+.hide{display:none!important}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.card{background:var(--card);border-radius:20px;box-shadow:0 4px 0 var(--line);padding:16px}
+.logo{height:46px;width:auto;background:#fff;border-radius:12px;padding:4px 8px;display:block}
+b.logo{display:flex;align-items:center;font:800 15px "Baloo 2",sans-serif;color:#1d3b8b}
+.big{width:100%;border:0;background:var(--acc);color:#fff;font-weight:800;font-size:19px;padding:13px;border-radius:999px;box-shadow:0 5px 0 var(--accd);cursor:pointer;margin-top:6px}
+.big:disabled{opacity:.6}
+.pill{border:0;background:#fff;color:#1d3b8b;font-weight:800;font-size:14px;border-radius:999px;padding:8px 14px;cursor:pointer}
+/* giriş */
+.login{min-height:100vh;display:grid;place-items:center;padding:20px}
+.lbox{width:min(100%,420px);text-align:center}
+.lbox .logo{margin:0 auto 10px}
+.lbox h1{font-size:30px}
+.lbox .sub{color:var(--soft);font-weight:700;margin:2px 0 4px}
+.lbox .tn{font-weight:800;color:var(--acc);margin:0 0 6px}
+.lbox label{display:block;text-align:left;font-weight:800;margin:12px 0 4px}
+.lbox input{width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-size:17px}
+.err{color:var(--rt);font-weight:800;min-height:1.4em;margin:10px 0 0}
+.links{font-size:14px;color:var(--soft);font-weight:700;margin:14px 0 0}
+.links a{color:inherit}
+/* panel */
+.top{background:var(--sun);border-radius:0 0 30px 30px;padding:14px 0 18px;margin-bottom:18px}
+.tbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tbar .who{flex:1}
+.tbar h1{font-size:26px;color:#1d3b8b}
+.tbar small{font-weight:800;color:#5a4a12}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.tile b{display:block;font:800 30px "Baloo 2",sans-serif;color:var(--acc)}
+.tile span{font-weight:700;color:var(--soft);font-size:14px}
+section{margin:0 0 22px}
+section h2{font-size:24px}
+.hint{color:var(--soft);font-weight:700;margin:2px 0 10px;font-size:14px}
+.scroll{overflow-x:auto;border-radius:16px;background:var(--card);box-shadow:0 4px 0 var(--line)}
+table{border-collapse:collapse;width:100%}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:13px;color:var(--soft);font-weight:800;background:var(--card);position:sticky;top:0}
+th.k{text-align:center;cursor:help}
+td.n{font-weight:800;position:sticky;left:0;background:var(--card)}
+td.c{text-align:center;padding:5px}
+.cell{display:inline-block;min-width:64px;border:0;border-radius:12px;padding:5px 8px;font-weight:800;cursor:pointer;line-height:1.15}
+.cell small{display:block;font-weight:700;font-size:11.5px;opacity:.9}
+.cell.g{background:var(--g);color:var(--gt)}.cell.y{background:var(--y);color:var(--yt)}.cell.r{background:var(--r);color:var(--rt)}
+.cell.e{background:transparent;color:var(--soft);cursor:default;font-weight:700}
+.leg{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700;color:var(--soft);margin-top:8px}
+.leg i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+select{padding:9px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:700;max-width:100%}
+.qs{display:grid;gap:8px}
+.q{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+.q .no{font:800 15px "Baloo 2",sans-serif;width:34px;height:34px;border-radius:50%;background:var(--bg);display:grid;place-items:center}
+.q .tx{font-weight:700}
+.q .tx small{display:block;color:var(--soft)}
+.bar{width:150px;height:12px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--rt)}
+.q .pct{font-weight:800;font-size:13px;color:var(--soft);text-align:right}
+.ov{position:fixed;inset:0;background:rgba(20,30,50,.5);display:grid;place-items:center;padding:16px;z-index:20}
+.modal{width:min(100%,720px);max-height:90vh;overflow:auto}
+.modal h3{font-size:22px}
+.det{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;margin:10px 0}
+.det .m{font-size:18px}
+.det .t{font-weight:700}
+.det .t small{display:block;color:var(--soft);font-weight:700}
+.danger{border:0;background:var(--r);color:var(--rt);font-weight:800;border-radius:999px;padding:8px 14px;cursor:pointer}
+.empty{padding:24px;text-align:center;color:var(--soft);font-weight:700}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{width:80px}}
+@media print{.noprint{display:none!important}body{background:#fff}.top{background:none}.card,.scroll{box-shadow:none;border:1px solid #ccc}.ov{display:none!important}th{position:static}td.n{position:static}}
+</style></head><body>
+<div id="jsErr" style="display:none;margin:12px;padding:12px;border-radius:12px;background:#fff0ec;color:#8a1c10;font:14px/1.4 sans-serif"></div>
+<script>window.onerror=function(m,s,l){var e=document.getElementById('jsErr');if(e){e.style.display='block';e.innerHTML='Bir hata oluştu: '+String(m).replace(/</g,'&lt;')+' (satır '+l+')';}};</script>
+
+<section class="login" id="login" style="margin:0">
+  <form class="lbox card" id="lf" autocomplete="on">
+    <img class="logo" src="../logo.png" alt="Özel PEV Okulları" onerror="this.outerHTML='<b class=\'logo\' style=\'margin:0 auto 10px;width:max-content\'>Özel PEV Okulları</b>'">
+    <h1>Özel PEV Okulları</h1>
+    <p class="sub">Hayat Bilgisi Testleri · Kontrol Paneli</p>
+    <p class="tn" id="tn">Öğretmen girişi</p>
+    <label for="u">Kullanıcı adı</label>
+    <input id="u" name="username" autocomplete="username" autocapitalize="none" spellcheck="false">
+    <label for="p">Şifre</label>
+    <input id="p" name="password" type="password" autocomplete="current-password">
+    <p class="err" id="lerr" role="alert"></p>
+    <button class="big" id="lbtn" type="submit">Giriş yap</button>
+    <p class="links">Nezaket Yolculuğu paneliyle aynı kullanıcı adı ve şifre · <a href="./">Öğrenci girişi</a></p>
+  </form>
+</section>
+
+<div id="panel" class="hide">
+<header class="top"><div class="wrap tbar">
+  <img class="logo" src="../logo.png" alt="Özel PEV Okulları" onerror="this.outerHTML='<b class=\'logo\'>PEV</b>'">
+  <div class="who"><h1 id="hi">Merhaba</h1><small id="sub2">Hayat Bilgisi Testleri · Kontrol Paneli</small></div>
+  <button class="pill noprint" id="yen" type="button">↻ Yenile</button>
+  <button class="pill noprint" id="csv" type="button">Excel'e aktar</button>
+  <button class="pill noprint" id="yaz" type="button">Yazdır</button>
+  <button class="pill noprint" id="cik" type="button">Çıkış</button>
+</div></header>
+
+<main class="wrap">
+  <div class="tiles">
+    <div class="tile card"><b id="t1">0</b><span>test çözen öğrenci</span></div>
+    <div class="tile card"><b id="t2">0</b><span>tamamlanan test</span></div>
+    <div class="tile card"><b id="t3">–</b><span>ilk denemede ortalama başarı</span></div>
+    <div class="tile card"><b id="t4">0</b><span>yanlışlar testini bekleyen</span></div>
+  </div>
+
+  <section>
+    <h2>Öğrenciler ve öğrenme çıktıları</h2>
+    <p class="hint">Her kutuda ilk denemedeki doğru sayısı ve önerilen +/- işareti var. Alt satır yanlışlar testinin durumudur. Ayrıntı için kutuya dokunun.</p>
+    <div class="scroll"><table id="mx"></table></div>
+    <div class="leg"><span><i style="background:var(--g)"></i>8–10 doğru (+)</span><span><i style="background:var(--y)"></i>5–7 doğru (−)</span><span><i style="background:var(--r)"></i>0–4 doğru (−)</span><span>💡 kolaylaştırıcı kullanılan soru sayısı</span><span>⏳ yanlışlar testi bekleniyor · T 2/3 yanlışlar testi sonucu</span></div>
+  </section>
+
+  <section>
+    <h2>Soru analizi</h2>
+    <p class="hint">Seçilen öğrenme çıktısında, sınıfınızın ilk denemede en çok zorlandığı sorular</p>
+    <div class="row noprint"><select id="ks" aria-label="Öğrenme çıktısı seçin"></select></div>
+    <div class="qs" id="qa"></div>
+  </section>
+</main>
+</div>
+
+<div class="ov hide" id="ov"><div class="card modal" id="md" role="dialog" aria-modal="true"></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="../ayar.js"></script>
+<script src="ortak.js"></script>
+<script>
+(function(){"use strict";
+const el=id=>document.getElementById(id),esc=HB.esc,AY=window.NEZAKET_AYAR||{};
+const sb=HB.sunucu("hb-ogretmen-oturum");
+if(!sb){el("lerr").textContent="Sunucuya bağlanılamadı. İnternet bağlantınızı kontrol edin.";el("lbtn").disabled=true;return}
+let me=null,LISTE=null,KONU={},OGR={},rows=[];
+const pre=(AY.ogretmenler||[]).find(o=>o.k===new URLSearchParams(location.search).get("o"));
+if(pre){el("tn").textContent=(pre.sinif?pre.sinif+" · ":"")+pre.ad;el("u").value=pre.kullanici}
+
+el("lf").addEventListener("submit",async e=>{
+  e.preventDefault();el("lerr").textContent="";
+  let u=el("u").value.trim().toLowerCase().replace(/\s+/g,"");const p=el("p").value;
+  if(!u||!p){el("lerr").textContent="Kullanıcı adı ve şifreyi yazın.";return}
+  if(u.indexOf("@")<0)u+=AY.eposta;
+  el("lbtn").disabled=true;el("lbtn").textContent="Giriş yapılıyor…";
+  const {error}=await sb.auth.signInWithPassword({email:u,password:p});
+  el("lbtn").disabled=false;el("lbtn").textContent="Giriş yap";
+  if(error){el("lerr").textContent="Kullanıcı adı veya şifre hatalı.";return}
+  start();
+});
+el("cik").addEventListener("click",async()=>{await sb.auth.signOut();location.reload()});
+el("yaz").addEventListener("click",()=>print());
+el("yen").addEventListener("click",()=>yukle());
+el("csv").addEventListener("click",csv);
+el("ks").addEventListener("change",analiz);
+el("ov").addEventListener("click",e=>{if(e.target.id==="ov"||e.target.closest("[data-kapat]"))el("ov").classList.add("hide")});
+addEventListener("keydown",e=>{if(e.key==="Escape")el("ov").classList.add("hide")});
+
+async function start(){
+  const {data:s}=await sb.auth.getSession();
+  if(!s.session||s.session.user.is_anonymous){el("login").classList.remove("hide");el("panel").classList.add("hide");return}
+  const {data,error}=await sb.from("ogretmenler").select("anahtar,ad").maybeSingle();
+  if(error||!data){el("lerr").textContent="Bu hesap bir öğretmene bağlı değil.";await sb.auth.signOut();return}
+  me=data;el("hi").textContent="Merhaba "+me.ad;
+  const mo=(AY.ogretmenler||[]).find(o=>o.k===me.anahtar);if(mo&&mo.sinif)el("sub2").textContent=mo.sinif+" Sınıfı · Hayat Bilgisi Testleri";
+  document.title=me.ad+" · Hayat Bilgisi Testleri";
+  el("login").classList.add("hide");el("panel").classList.remove("hide");
+  try{LISTE=await HB.ilk("sorular/liste.json");await Promise.all(LISTE.konular.map(async t=>{KONU[t.kod]=await HB.ilk("sorular/"+t.dosya)}))}
+  catch(e){el("mx").innerHTML=`<tr><td class="empty">Soru dosyaları yüklenemedi.</td></tr>`;return}
+  el("ks").innerHTML=LISTE.konular.map(t=>`<option value="${esc(t.kod)}">${esc(t.kod)} · ${esc(t.baslik)}</option>`).join("");
+  yukle();
+}
+async function yukle(){
+  el("yen").textContent="Yükleniyor…";
+  const {data,error}=await sb.from(HB.TABLO).select("owner,ogrenci,ad,konu,tur,dogru,toplam,kolaylastirici,detay,bitis,guncelleme").eq("ogretmen",me.anahtar).limit(10000);
+  el("yen").textContent="↻ Yenile";
+  if(error){el("mx").innerHTML=`<tr><td class="empty">Veriler alınamadı: ${esc(error.message)}</td></tr>`;return}
+  rows=data||[];topla();ciz();ilkSecim();analiz();
+}
+/* Aynı öğrenci farklı cihazdan girmiş olabilir: ad + konu + tür için en yeni kaydı al */
+function topla(){
+  OGR={};
+  for(const r of rows){const o=OGR[r.ogrenci]=OGR[r.ogrenci]||{ad:r.ad,k:{}};
+    const k=o.k[r.konu]=o.k[r.konu]||{};const eski=k[r.tur];
+    if(!eski||new Date(r.guncelleme)>new Date(eski.guncelleme))k[r.tur]=r;
+    if(new Date(r.guncelleme)>new Date(o.son||0)){o.son=r.guncelleme;o.ad=r.ad}}
+}
+const sinif=d=>d>=8?"g":d>=5?"y":"r";
+const isaret=a=>a?(a.dogru/a.toplam>=.8?"+":"-"):"";
+function tekrarHuc(k){
+  if(!k||!k.ana)return"";const yan=(k.ana.detay||[]).filter(x=>!x.ilk).length;if(!yan)return"yanlış yok";
+  if(k.tekrar)return`T ${k.tekrar.dogru}/${k.tekrar.toplam}`;
+  return HB.tekrarAcilis(k.ana.bitis)>new Date()?"⏳ bekliyor":"⏳ açık";
+}
+function ciz(){
+  const ogr=Object.entries(OGR).sort((a,b)=>a[1].ad.localeCompare(b[1].ad,"tr"));
+  const K=LISTE.konular;let t2=0,top=0,dog=0,bek=0;
+  for(const [,o] of ogr)for(const t of K){const k=o.k[t.kod];if(k&&k.ana){t2++;top+=k.ana.toplam;dog+=k.ana.dogru;if((k.ana.detay||[]).some(x=>!x.ilk)&&!k.tekrar)bek++}if(k&&k.tekrar)t2++}
+  el("t1").textContent=ogr.length;el("t2").textContent=t2;el("t3").textContent=top?"%"+Math.round(dog/top*100):"–";el("t4").textContent=bek;
+  if(!ogr.length){el("mx").innerHTML=`<tr><td class="empty">Henüz test çözen öğrenci yok. Öğrenciler testleri bitirdikçe burada görünecek.</td></tr>`;return}
+  let h=`<thead><tr><th>Öğrenci</th>${K.map(t=>`<th class="k" title="${esc(t.baslik)}">${esc(t.simge||"")} ${esc(t.kod.replace("HB.",""))}</th>`).join("")}</tr></thead><tbody>`;
+  for(const [key,o] of ogr){h+=`<tr><td class="n">${esc(o.ad)}</td>`;
+    for(const t of K){const k=o.k[t.kod];
+      if(!k||!k.ana)h+=`<td class="c"><span class="cell e">–</span></td>`;
+      else h+=`<td class="c"><button class="cell ${sinif(k.ana.dogru)}" data-o="${esc(key)}" data-k="${esc(t.kod)}">${k.ana.dogru}/${k.ana.toplam} ${isaret(k.ana)}${k.ana.kolaylastirici?` · 💡${k.ana.kolaylastirici}`:""}<small>${esc(tekrarHuc(k))}</small></button></td>`}
+    h+=`</tr>`}
+  el("mx").innerHTML=h+"</tbody>";
+}
+el("mx").addEventListener("click",e=>{const b=e.target.closest("button.cell");if(b)detay(b.dataset.o,b.dataset.k)});
+function soru(kod,id){const d=KONU[kod];if(!d)return null;for(const s of d.sorular){if(s.id===id)return s;if(s.ikiz&&s.ikiz.id===id)return s.ikiz}return null}
+function detay(key,kod){
+  const o=OGR[key],k=o.k[kod],t=LISTE.konular.find(x=>x.kod===kod);
+  const liste=(r,baslik)=>{if(!r)return"";const tarih=new Date(r.bitis).toLocaleString("tr-TR",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
+    return `<h3 style="margin-top:14px">${baslik} · ${r.dogru}/${r.toplam}</h3><p class="hint">${esc(tarih)}</p><div class="det">`+(r.detay||[]).map((c,i)=>{const s=soru(kod,c.id);
+      const m=c.ilk?"✅":c.son?"💡":"❌",acik=c.ilk?"İlk denemede doğru":c.son?"Kolaylaştırıcıdan sonra doğru":"Doğru cevap gösterildi";
+      return `<span class="m" title="${acik}">${m}</span><span class="t">${i+1}. ${esc(s?s.soru:c.id)}<small>${acik}</small></span>`}).join("")+`</div>`};
+  let tek="";if(k.ana&&!k.tekrar){const yan=(k.ana.detay||[]).filter(x=>!x.ilk).length;if(yan)tek=`<p class="hint">Yanlışlar testi (${yan} soru) ${esc(HB.tarihYaz(HB.tekrarAcilis(k.ana.bitis)))} itibarıyla açık.</p>`}
+  el("md").innerHTML=`<div class="row"><div style="flex:1"><h3>${esc(o.ad)}</h3><p class="hint" style="margin:0">${esc(kod)} · ${esc(t?t.baslik:"")}</p></div><button class="pill" data-kapat type="button" style="background:var(--bg);color:var(--ink)">Kapat ✕</button></div>
+   ${liste(k.ana,"İlk test")}${tek}${liste(k.tekrar,"Yanlışlarla ilgili test")}
+   <div class="row noprint" style="margin-top:14px"><button class="danger" id="sil" type="button">Bu öğrencinin bu konudaki sonuçlarını sil</button></div>
+   <p class="hint">Adı yanlış yazılmış ya da deneme amaçlı girilmiş kayıtları panelden temizlemek içindir.</p>`;
+  el("ov").classList.remove("hide");
+  el("sil").addEventListener("click",async()=>{
+    if(!confirm(o.ad+" adlı öğrencinin "+kod+" sonuçları silinsin mi?"))return;
+    const {error}=await sb.from(HB.TABLO).delete().eq("ogretmen",me.anahtar).eq("ogrenci",key).eq("konu",kod);
+    if(error){alert("Silinemedi: "+error.message);return}
+    el("ov").classList.add("hide");yukle();
+  });
+}
+let secildi=false;
+function ilkSecim(){if(secildi)return;let en=null,n=0;for(const t of LISTE.konular){const c=Object.values(OGR).filter(o=>o.k[t.kod]&&o.k[t.kod].ana).length;if(c>n){n=c;en=t.kod}}if(en){el("ks").value=en;secildi=true}}
+el("ks").addEventListener("change",()=>{secildi=true});
+function analiz(){
+  const kod=el("ks").value,d=KONU[kod];if(!d){el("qa").innerHTML="";return}
+  const say={},n={};let ogr=0;
+  for(const o of Object.values(OGR)){const k=o.k[kod];if(!k||!k.ana)continue;ogr++;for(const c of k.ana.detay||[]){n[c.id]=(n[c.id]||0)+1;if(!c.ilk)say[c.id]=(say[c.id]||0)+1}}
+  if(!ogr){el("qa").innerHTML=`<div class="card empty">Bu öğrenme çıktısında henüz test çözen öğrenci yok.</div>`;return}
+  el("qa").innerHTML=d.sorular.map((s,i)=>({s,i,y:say[s.id]||0,n:n[s.id]||0})).sort((a,b)=>b.y-a.y||a.i-b.i).map(x=>{const p=x.n?Math.round(x.y/x.n*100):0;
+    return `<div class="card q"><span class="no">${x.i+1}</span><span class="tx">${esc(x.s.soru)}<small>${esc(x.s.seviye||"")} · Doğru cevap: ${esc(x.s.secenekler[x.s.dogru])}</small></span><span><div class="bar" aria-hidden="true"><i style="width:${p}%"></i></div><div class="pct">${x.y}/${x.n} öğrenci zorlandı</div></span></div>`}).join("");
+}
+function csv(){
+  const K=LISTE.konular,ogr=Object.values(OGR).sort((a,b)=>a.ad.localeCompare(b.ad,"tr"));
+  const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
+  let s=["Öğrenci",...K.flatMap(t=>[t.kod+" doğru",t.kod+" işaret",t.kod+" yanlışlar testi"])].map(q).join(";")+"\n";
+  for(const o of ogr)s+=[o.ad,...K.flatMap(t=>{const k=o.k[t.kod];return k&&k.ana?[k.ana.dogru+"/"+k.ana.toplam,isaret(k.ana),tekrarHuc(k)]:["","",""]})].map(q).join(";")+"\n";
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+s],{type:"text/csv;charset=utf-8"}));
+  a.download="hayat-bilgisi-testleri.csv";document.body.appendChild(a);a.click();a.remove();
+}
+start();
+})();
+</script>
+</body></html>
