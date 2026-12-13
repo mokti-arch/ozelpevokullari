@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nezaket Yolculuğu</title>
+<meta name="description" content="2. sınıflar için evde nezaket ve görgü kuralları takip etkinliği">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff6dc;--card:#fff;--ink:#2b1b3d;--soft:#6d5a80;--acc:#ff6b5b;--line:#f0dfb4;--sun:#ffd75e;}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1f1630;--card:#2c2142;--ink:#fbefff;--soft:#c9b8dc;--acc:#ff8a7c;--line:#43345c;--sun:#6b4e12}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(5vw,16px)}
+a{color:inherit}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;font-size:20px;padding:15px 32px;border-radius:999px;box-shadow:0 6px 0 #c94a3c}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c94a3c}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{background:var(--sun);border-radius:0 0 44px 44px;padding:18px 0 44px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.brand img{height:54px;width:auto;display:block;background:#fff;border-radius:12px;padding:4px 8px}
+.brand b{font:800 18px/1.1 "Baloo 2",Nunito,sans-serif;background:#fff;color:#1d3b8b;border-radius:12px;padding:8px 12px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(42px,8vw,72px);color:var(--acc);font-weight:800}
+.hero p{font-size:clamp(18px,2.6vw,22px);font-weight:700;margin:12px 0 24px}
+.duo{display:flex;justify-content:center}.duo svg{width:min(50%,220px);height:auto}
+.duo svg+svg{margin-left:-6%}
+.duo svg:first-child{animation:bob 3s ease-in-out infinite}.duo svg:last-child{animation:bob 3s ease-in-out 1.5s infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+section{padding:46px 0 0}
+section h2{font-size:clamp(28px,5vw,40px);margin-bottom:6px}
+.sub{color:var(--soft);margin:0 0 20px;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.card{background:var(--card);border-radius:24px;padding:20px;box-shadow:0 5px 0 var(--line)}
+.card b.n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;font:800 24px "Baloo 2",Nunito,sans-serif;margin-bottom:10px}
+.card h3{font:800 21px/1.15 "Baloo 2",Nunito,sans-serif;margin:0 0 6px}
+.card p{margin:0}
+.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lv .card{text-align:center;padding:12px 10px 16px}
+.lv svg{width:100%;max-width:150px;height:auto}
+.lv strong{display:block;font:800 22px/1.1 "Baloo 2",Nunito,sans-serif}
+.lv span{color:var(--acc);font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border-radius:999px;padding:8px 14px;font-weight:700;box-shadow:0 3px 0 var(--line)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.cta{margin:52px 0 0;background:#2b1b3d;color:#fff;border-radius:32px;padding:34px 26px;text-align:center}
+.cta h2{color:#ffd75e;font-size:clamp(28px,5vw,40px)}
+.cta p{margin:8px 0 22px;font-weight:700}
+footer{padding:30px 0 40px;color:var(--soft);font-weight:700;text-align:center;font-size:15px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;text-align:center}.duo{order:-1}.lv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="jsErr" style="display:none;margin:12px;padding:12px;border-radius:12px;background:#fff0ec;color:#8a1c10;font:14px/1.4 sans-serif"></div>
+<script>window.onerror=function(m,s,l){var e=document.getElementById('jsErr');if(e){e.style.display='block';e.innerHTML='Bir hata oluştu, lütfen öğretmeninize bu yazıyı iletin: '+String(m).replace(/</g,'&lt;')+' (satır '+l+')';}};</script>
+<noscript><div style="margin:12px;padding:14px;border-radius:12px;background:#fff0ec;color:#8a1c10;font:16px/1.4 sans-serif"><b>Bu sayfa şu an çalışamıyor.</b> Tarayıcınızda JavaScript kapalı ya da sayfa bir uygulamanın içinde açıldı. Lütfen bağlantıyı Chrome veya Safari'de açın.</div></noscript>
+<header><div class="wrap brand"><img src="logo.png" alt="Özel PEV Okulları" onerror="this.outerHTML='<b>Özel PEV Okulları</b>'"></div><div class="wrap hero">
+ <div><h1>Nezaket Yolculuğu</h1>
+ <p>Evde nezaket sözcüklerini kullanalım, seviye atlayalım, tacımızı birlikte kazanalım!</p>
+ <a class="btn" href="uygulama.html">Uygulamaya giriş →</a></div>
+ <div class="duo" id="duo" aria-hidden="true"><svg viewBox="0 0 200 220" role="img" aria-label="Taç seviyesi karakteri"><ellipse cx="100" cy="212" rx="58" ry="7" fill="rgba(0,0,0,.12)"/><path d="M58 130 Q100 118 142 130 L156 205 Q100 214 44 205Z" fill="#c4314b"/><rect x="70" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><rect x="108" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><path d="M62 132 Q100 120 138 132 L150 190 Q100 200 50 190Z" fill="#ff7a8a"/><path d="M64 140 Q46 160 52 180" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M136 140 Q156 150 160 128" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="52" cy="78" r="17" fill="#6b3a1f"/><circle cx="148" cy="78" r="17" fill="#6b3a1f"/><circle cx="58" cy="66" r="6" fill="#ff7a8a"/><circle cx="142" cy="66" r="6" fill="#ff7a8a"/><circle cx="100" cy="88" r="46" fill="#ffd2b0"/><path d="M54 86 Q56 38 100 40 Q144 38 146 86 Q132 62 100 60 Q76 60 54 86Z" fill="#6b3a1f"/><ellipse cx="83" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><ellipse cx="117" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><circle cx="85" cy="89" r="2" fill="#fff"/><circle cx="119" cy="89" r="2" fill="#fff"/><circle cx="72" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><circle cx="128" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><path d="M88 108 Q100 120 112 108" stroke="#2b1b3d" stroke-width="4" fill="#ff7a8a" stroke-linecap="round"/><path d="M88 132 L100 156 L112 132" stroke="#3a6fd8" stroke-width="7" fill="none"/><circle cx="100" cy="162" r="14" fill="#f2b705" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="M100 153 l3 6 6.5 .8 -4.8 4.4 1.3 6.4 -6 -3.2 -6 3.2 1.3 -6.4 -4.8 -4.4 6.5 -.8z" fill="rgba(255,255,255,.75)"/><path d="M66 50 L72 18 L86 38 L100 10 L114 38 L128 18 L134 50 Z" fill="#f2b705" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/><circle cx="100" cy="30" r="5" fill="#ff5b7a"/><circle cx="76" cy="36" r="4" fill="#5bc0ff"/><circle cx="124" cy="36" r="4" fill="#5bc0ff"/><g fill="#f2b705"><circle cx="30" cy="40" r="4"/><circle cx="172" cy="70" r="5"/><circle cx="24" cy="120" r="3"/><circle cx="178" cy="150" r="4"/></g></svg><svg viewBox="0 0 200 220" role="img" aria-label="Taç seviyesi karakteri"><ellipse cx="100" cy="212" rx="58" ry="7" fill="rgba(0,0,0,.12)"/><path d="M58 130 Q100 118 142 130 L156 205 Q100 214 44 205Z" fill="#c4314b"/><rect x="70" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><rect x="108" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><path d="M64 132 Q100 120 136 132 L140 188 Q100 194 60 188Z" fill="#ff7a8a"/><path d="M64 140 Q46 160 52 180" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M136 140 Q156 150 160 128" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="100" cy="88" r="46" fill="#ffd2b0"/><path d="M56 82 Q58 40 100 42 Q142 40 144 82 Q138 64 118 62 Q112 70 96 66 Q86 74 70 66 Q60 70 56 82Z" fill="#3d2a1a"/><path d="M98 44 q8 -14 18 -6" stroke="#3d2a1a" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="83" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><ellipse cx="117" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><circle cx="85" cy="89" r="2" fill="#fff"/><circle cx="119" cy="89" r="2" fill="#fff"/><circle cx="72" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><circle cx="128" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><path d="M88 108 Q100 120 112 108" stroke="#2b1b3d" stroke-width="4" fill="#ff7a8a" stroke-linecap="round"/><path d="M88 132 L100 156 L112 132" stroke="#3a6fd8" stroke-width="7" fill="none"/><circle cx="100" cy="162" r="14" fill="#f2b705" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="M100 153 l3 6 6.5 .8 -4.8 4.4 1.3 6.4 -6 -3.2 -6 3.2 1.3 -6.4 -4.8 -4.4 6.5 -.8z" fill="rgba(255,255,255,.75)"/><path d="M66 50 L72 18 L86 38 L100 10 L114 38 L128 18 L134 50 Z" fill="#f2b705" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/><circle cx="100" cy="30" r="5" fill="#ff5b7a"/><circle cx="76" cy="36" r="4" fill="#5bc0ff"/><circle cx="124" cy="36" r="4" fill="#5bc0ff"/><g fill="#f2b705"><circle cx="30" cy="40" r="4"/><circle cx="172" cy="70" r="5"/><circle cx="24" cy="120" r="3"/><circle cx="178" cy="150" r="4"/></g></svg></div>
+</div></header>
+<main class="wrap">
+<section><h2>Değerli velilerimiz</h2>
+<p>Hayat Bilgisi dersimizde “Toplumsal yaşamda nezaket ve görgü kuralları” konusunu işliyoruz. Öğrendiklerimizin evde de yaşaması için <b>Nezaket Yolculuğu</b> etkinliğini başlatıyoruz. Çocuğunuz nazik bir davranış gösterdiğinde telefonunuzdan işaretliyorsunuz, çocuğunuzun karakteri de her seviyede yeni bir ödül kazanıyor.</p></section>
+<section><h2>Nasıl kullanılır?</h2><p class="sub">Üyelik veya giriş gerekmez.</p>
+<div class="steps">
+<div class="card"><b class="n">1</b><h3>Uygulamayı açın</h3><p>“Uygulamayı aç” düğmesine dokunun ya da karekodu telefonunuzun kamerasıyla okutun.</p></div>
+<div class="card"><b class="n">2</b><h3>Öğretmeni ve karakteri seçin</h3><p>Sınıf öğretmeninizi seçin, çocuğunuzun adını yazın, kız ya da erkek karakteri birlikte seçin.</p></div>
+<div class="card"><b class="n">3</b><h3>Her nazik davranışta dokunun</h3><p>Çocuğunuz bir nezaket sözcüğü kullandığında ya da bir görgü kuralına uyduğunda ilgili satıra bir kez dokunun.</p></div>
+</div></section>
+<section><h2>Seviyeler</h2><p class="sub">Her seviyenin kendi hedefi vardır: bir seviye bitince yenisinin sayacı sıfırdan başlar. Her pazartesi yolculuk yeniden başlar.</p>
+<div class="lv" id="lv"><div class="card"><svg viewBox="0 0 200 220" role="img" aria-label="Bronz seviyesi karakteri"><ellipse cx="100" cy="212" rx="58" ry="7" fill="rgba(0,0,0,.12)"/><rect x="70" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><rect x="108" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><path d="M62 132 Q100 120 138 132 L150 190 Q100 200 50 190Z" fill="#e8a06a"/><path d="M64 140 Q46 160 52 180" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M136 140 Q156 150 160 128" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="52" cy="78" r="17" fill="#6b3a1f"/><circle cx="148" cy="78" r="17" fill="#6b3a1f"/><circle cx="58" cy="66" r="6" fill="#ff7a8a"/><circle cx="142" cy="66" r="6" fill="#ff7a8a"/><circle cx="100" cy="88" r="46" fill="#ffd2b0"/><path d="M54 86 Q56 38 100 40 Q144 38 146 86 Q132 62 100 60 Q76 60 54 86Z" fill="#6b3a1f"/><ellipse cx="83" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><ellipse cx="117" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><circle cx="85" cy="89" r="2" fill="#fff"/><circle cx="119" cy="89" r="2" fill="#fff"/><circle cx="72" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><circle cx="128" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><path d="M88 108 Q100 120 112 108" stroke="#2b1b3d" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M88 132 L100 156 L112 132" stroke="#3a6fd8" stroke-width="7" fill="none"/><circle cx="100" cy="162" r="14" fill="#c98243" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="M100 153 l3 6 6.5 .8 -4.8 4.4 1.3 6.4 -6 -3.2 -6 3.2 1.3 -6.4 -4.8 -4.4 6.5 -.8z" fill="rgba(255,255,255,.75)"/></svg><strong>Bronz</strong><span>5 nazik davranış</span></div><div class="card"><svg viewBox="0 0 200 220" role="img" aria-label="Gümüş seviyesi karakteri"><ellipse cx="100" cy="212" rx="58" ry="7" fill="rgba(0,0,0,.12)"/><rect x="70" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><rect x="108" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><path d="M64 132 Q100 120 136 132 L140 188 Q100 194 60 188Z" fill="#cfd6e2"/><path d="M64 140 Q46 160 52 180" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M136 140 Q156 150 160 128" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="100" cy="88" r="46" fill="#ffd2b0"/><path d="M56 82 Q58 40 100 42 Q142 40 144 82 Q138 64 118 62 Q112 70 96 66 Q86 74 70 66 Q60 70 56 82Z" fill="#3d2a1a"/><path d="M98 44 q8 -14 18 -6" stroke="#3d2a1a" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="83" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><ellipse cx="117" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><circle cx="85" cy="89" r="2" fill="#fff"/><circle cx="119" cy="89" r="2" fill="#fff"/><circle cx="72" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><circle cx="128" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><path d="M88 108 Q100 120 112 108" stroke="#2b1b3d" stroke-width="4" fill="#ff7a8a" stroke-linecap="round"/><path d="M88 132 L100 156 L112 132" stroke="#3a6fd8" stroke-width="7" fill="none"/><circle cx="100" cy="162" r="14" fill="#a9b3c2" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="M100 153 l3 6 6.5 .8 -4.8 4.4 1.3 6.4 -6 -3.2 -6 3.2 1.3 -6.4 -4.8 -4.4 6.5 -.8z" fill="rgba(255,255,255,.75)"/><path d="M160 40 l4 9 10 1 -7.5 7 2 10 -8.5 -5 -8.5 5 2 -10 -7.5 -7 10 -1z" fill="#a9b3c2"/></svg><strong>Gümüş</strong><span>10 nazik davranış</span></div><div class="card"><svg viewBox="0 0 200 220" role="img" aria-label="Altın seviyesi karakteri"><ellipse cx="100" cy="212" rx="58" ry="7" fill="rgba(0,0,0,.12)"/><path d="M58 130 Q100 118 142 130 L156 205 Q100 214 44 205Z" fill="#e04f5f"/><rect x="70" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><rect x="108" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><path d="M62 132 Q100 120 138 132 L150 190 Q100 200 50 190Z" fill="#ffd84d"/><path d="M64 140 Q46 160 52 180" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M136 140 Q156 150 160 128" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="52" cy="78" r="17" fill="#6b3a1f"/><circle cx="148" cy="78" r="17" fill="#6b3a1f"/><circle cx="58" cy="66" r="6" fill="#ff7a8a"/><circle cx="142" cy="66" r="6" fill="#ff7a8a"/><circle cx="100" cy="88" r="46" fill="#ffd2b0"/><path d="M54 86 Q56 38 100 40 Q144 38 146 86 Q132 62 100 60 Q76 60 54 86Z" fill="#6b3a1f"/><ellipse cx="83" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><ellipse cx="117" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><circle cx="85" cy="89" r="2" fill="#fff"/><circle cx="119" cy="89" r="2" fill="#fff"/><circle cx="72" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><circle cx="128" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><path d="M88 108 Q100 120 112 108" stroke="#2b1b3d" stroke-width="4" fill="#ff7a8a" stroke-linecap="round"/><path d="M88 132 L100 156 L112 132" stroke="#3a6fd8" stroke-width="7" fill="none"/><circle cx="100" cy="162" r="14" fill="#f2b705" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="M100 153 l3 6 6.5 .8 -4.8 4.4 1.3 6.4 -6 -3.2 -6 3.2 1.3 -6.4 -4.8 -4.4 6.5 -.8z" fill="rgba(255,255,255,.75)"/><path d="M160 36 l4 9 10 1 -7.5 7 2 10 -8.5 -5 -8.5 5 2 -10 -7.5 -7 10 -1z" fill="#f2b705"/><path d="M34 52 l3 6 7 1 -5 5 1 7 -6 -3.5 -6 3.5 1 -7 -5 -5 7 -1z" fill="#f2b705"/></svg><strong>Altın</strong><span>15 nazik davranış</span></div><div class="card"><svg viewBox="0 0 200 220" role="img" aria-label="Taç seviyesi karakteri"><ellipse cx="100" cy="212" rx="58" ry="7" fill="rgba(0,0,0,.12)"/><path d="M58 130 Q100 118 142 130 L156 205 Q100 214 44 205Z" fill="#c4314b"/><rect x="70" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><rect x="108" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><path d="M64 132 Q100 120 136 132 L140 188 Q100 194 60 188Z" fill="#ff7a8a"/><path d="M64 140 Q46 160 52 180" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M136 140 Q156 150 160 128" stroke="#ffd2b0" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="100" cy="88" r="46" fill="#ffd2b0"/><path d="M56 82 Q58 40 100 42 Q142 40 144 82 Q138 64 118 62 Q112 70 96 66 Q86 74 70 66 Q60 70 56 82Z" fill="#3d2a1a"/><path d="M98 44 q8 -14 18 -6" stroke="#3d2a1a" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="83" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><ellipse cx="117" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><circle cx="85" cy="89" r="2" fill="#fff"/><circle cx="119" cy="89" r="2" fill="#fff"/><circle cx="72" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><circle cx="128" cy="106" r="7" fill="#ff9a8b" opacity=".7"/><path d="M88 108 Q100 120 112 108" stroke="#2b1b3d" stroke-width="4" fill="#ff7a8a" stroke-linecap="round"/><path d="M88 132 L100 156 L112 132" stroke="#3a6fd8" stroke-width="7" fill="none"/><circle cx="100" cy="162" r="14" fill="#f2b705" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="M100 153 l3 6 6.5 .8 -4.8 4.4 1.3 6.4 -6 -3.2 -6 3.2 1.3 -6.4 -4.8 -4.4 6.5 -.8z" fill="rgba(255,255,255,.75)"/><path d="M66 50 L72 18 L86 38 L100 10 L114 38 L128 18 L134 50 Z" fill="#f2b705" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/><circle cx="100" cy="30" r="5" fill="#ff5b7a"/><circle cx="76" cy="36" r="4" fill="#5bc0ff"/><circle cx="124" cy="36" r="4" fill="#5bc0ff"/><g fill="#f2b705"><circle cx="30" cy="40" r="4"/><circle cx="172" cy="70" r="5"/><circle cx="24" cy="120" r="3"/><circle cx="178" cy="150" r="4"/></g></svg><strong>Taç</strong><div style='font-weight:800'>En Nazik İnsan</div><span>20 nazik davranış</span></div></div></section>
+<section><h2>Neleri işaretleyeceğiz?</h2>
+<p class="sub">Nezaket sözcükleri</p><div class="chips" id="s1"></div>
+<p class="sub" style="margin-top:18px">Görgü kuralları</p><div class="chips" id="s2"></div></section>
+<section><h2>Bilmeniz gerekenler</h2>
+<div class="notes">
+<div class="card"><h3>Öğretmeniniz cuma günü görür</h3><p>İşaretler telefonunuzda ve yalnızca sınıf öğretmeninizin şifreli panelinde görünür. Öğretmeniniz her cuma çocuğunuzun haftasını kontrol eder. Lütfen hep aynı telefondan işaretleyin.</p></div>
+<div class="card"><h3>Yanlışlıkla mı dokundunuz?</h3><p>“Son işareti geri al” düğmesiyle son işareti silebilirsiniz.</p></div>
+<div class="card"><h3>Birlikte işaretleyin</h3><p>İşaretlemeyi çocuğunuzla birlikte yapmanız, seviye atladığında kutlamayı birlikte görmeniz onu daha da heveslendirir.</p></div>
+</div></section>
+<div class="cta"><h2>Yolculuğa hazır mısınız?</h2><p>Bir dokunuşla başlayın, kurulum gerekmez.</p><a class="btn" href="uygulama.html">Uygulamaya giriş →</a></div>
+</main>
+<footer>Özel PEV Okulları · 2. Sınıflar · <a href="ogretmen.html">Öğretmen girişi</a></footer>
+<script>(function(){"use strict";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const L=[
+ {k:0,ad:"Başlangıç",need:0,c:"#f7a8a0"},
+ {k:1,ad:"Bronz",need:5,c:"#c98243"},
+ {k:2,ad:"Gümüş",need:10,c:"#a9b3c2"},
+ {k:3,ad:"Altın",need:15,c:"#f2b705"},
+ {k:4,ad:"Taç",need:20,c:"#f2b705"}];
+{let t=0;for(const l of L){t+=l.need;l.min=t}}
+function hero(g,lv){
+ const skin="#ffd2b0",cheek="#ff9a8b",hair=g==="kiz"?"#6b3a1f":"#3d2a1a";
+ const shirt=["#7cc6ff","#e8a06a","#cfd6e2","#ffd84d","#ff7a8a"][lv];
+ const medal=["","#c98243","#a9b3c2","#f2b705","#f2b705"][lv];
+ let s=`<ellipse cx="100" cy="212" rx="58" ry="7" fill="rgba(0,0,0,.12)"/>`;
+ if(lv>=3)s+=`<path d="M58 130 Q100 118 142 130 L156 205 Q100 214 44 205Z" fill="${lv===4?"#c4314b":"#e04f5f"}"/>`;
+ s+=`<rect x="70" y="182" width="22" height="26" rx="9" fill="#4b3f72"/><rect x="108" y="182" width="22" height="26" rx="9" fill="#4b3f72"/>`;
+ if(g==="kiz")s+=`<path d="M62 132 Q100 120 138 132 L150 190 Q100 200 50 190Z" fill="${shirt}"/>`;
+ else s+=`<path d="M64 132 Q100 120 136 132 L140 188 Q100 194 60 188Z" fill="${shirt}"/>`;
+ s+=`<path d="M64 140 Q46 160 52 180" stroke="${skin}" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M136 140 Q156 150 160 128" stroke="${skin}" stroke-width="13" stroke-linecap="round" fill="none"/>`;
+ if(g==="kiz")s+=`<circle cx="52" cy="78" r="17" fill="${hair}"/><circle cx="148" cy="78" r="17" fill="${hair}"/><circle cx="58" cy="66" r="6" fill="#ff7a8a"/><circle cx="142" cy="66" r="6" fill="#ff7a8a"/>`;
+ s+=`<circle cx="100" cy="88" r="46" fill="${skin}"/>`;
+ if(g==="kiz")s+=`<path d="M54 86 Q56 38 100 40 Q144 38 146 86 Q132 62 100 60 Q76 60 54 86Z" fill="${hair}"/>`;
+ else s+=`<path d="M56 82 Q58 40 100 42 Q142 40 144 82 Q138 64 118 62 Q112 70 96 66 Q86 74 70 66 Q60 70 56 82Z" fill="${hair}"/><path d="M98 44 q8 -14 18 -6" stroke="${hair}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+ s+=`<ellipse cx="83" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><ellipse cx="117" cy="92" rx="5.5" ry="7" fill="#2b1b3d"/><circle cx="85" cy="89" r="2" fill="#fff"/><circle cx="119" cy="89" r="2" fill="#fff"/>`;
+ s+=`<circle cx="72" cy="106" r="7" fill="${cheek}" opacity=".7"/><circle cx="128" cy="106" r="7" fill="${cheek}" opacity=".7"/><path d="M88 108 Q100 120 112 108" stroke="#2b1b3d" stroke-width="4" fill="${lv>=2?"#ff7a8a":"none"}" stroke-linecap="round"/>`;
+ if(medal)s+=`<path d="M88 132 L100 156 L112 132" stroke="#3a6fd8" stroke-width="7" fill="none"/><circle cx="100" cy="162" r="14" fill="${medal}" stroke="rgba(0,0,0,.18)" stroke-width="2"/><path d="M100 153 l3 6 6.5 .8 -4.8 4.4 1.3 6.4 -6 -3.2 -6 3.2 1.3 -6.4 -4.8 -4.4 6.5 -.8z" fill="rgba(255,255,255,.75)"/>`;
+ if(lv===2)s+=`<path d="M160 40 l4 9 10 1 -7.5 7 2 10 -8.5 -5 -8.5 5 2 -10 -7.5 -7 10 -1z" fill="#a9b3c2"/>`;
+ if(lv===3)s+=`<path d="M160 36 l4 9 10 1 -7.5 7 2 10 -8.5 -5 -8.5 5 2 -10 -7.5 -7 10 -1z" fill="#f2b705"/><path d="M34 52 l3 6 7 1 -5 5 1 7 -6 -3.5 -6 3.5 1 -7 -5 -5 7 -1z" fill="#f2b705"/>`;
+ if(lv===4){s+=`<path d="M66 50 L72 18 L86 38 L100 10 L114 38 L128 18 L134 50 Z" fill="#f2b705" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/><circle cx="100" cy="30" r="5" fill="#ff5b7a"/><circle cx="76" cy="36" r="4" fill="#5bc0ff"/><circle cx="124" cy="36" r="4" fill="#5bc0ff"/>`;
+  s+=`<g fill="#f2b705"><circle cx="30" cy="40" r="4"/><circle cx="172" cy="70" r="5"/><circle cx="24" cy="120" r="3"/><circle cx="178" cy="150" r="4"/></g>`}
+ return `<svg viewBox="0 0 200 220" role="img" aria-label="${esc(L[lv].ad)} seviyesi karakteri">${s}</svg>`;
+}
+
+
+const S1=["Günaydın","Lütfen","Teşekkür ederim","Rica ederim","Özür dilerim","Müsaade eder misin?","Eline sağlık","Afiyet olsun","Yardım edebilir miyim?","İyi geceler"];
+const S2=["Selam vermek","Sırasını beklemek","Sözünü kesmeden dinlemek","Ağzı doluyken konuşmamak","Kapıyı çalıp izin istemek","Oyuncağını paylaşmak"];
+
+
+document.getElementById("s1").innerHTML=S1.map(s=>`<span>${esc(s)}</span>`).join("");
+document.getElementById("s2").innerHTML=S2.map(s=>`<span>${esc(s)}</span>`).join("");
+})();</script></body></html>
