@@ -119,7 +119,7 @@ select{padding:9px 12px;border-radius:12px;border:2px solid var(--line);backgrou
     <h2>Öğrenciler ve öğrenme çıktıları</h2>
     <p class="hint">Her kutuda ilk denemedeki doğru sayısı ve önerilen +/- işareti var. Alt satır yanlışlar testinin durumudur. Ayrıntı için kutuya dokunun.</p>
     <div class="scroll"><table id="mx"></table></div>
-    <div class="leg"><span><i style="background:var(--g)"></i>8–10 doğru (+)</span><span><i style="background:var(--y)"></i>5–7 doğru (−)</span><span><i style="background:var(--r)"></i>0–4 doğru (−)</span><span>💡 kolaylaştırıcı kullanılan soru sayısı</span><span>⏳ yanlışlar testi bekleniyor · T 2/3 yanlışlar testi sonucu</span></div>
+    <div class="leg"><span><i style="background:var(--g)"></i>%80 ve üzeri doğru (+)</span><span><i style="background:var(--y)"></i>%50–79 doğru (−)</span><span><i style="background:var(--r)"></i>%50'nin altında (−)</span><span>💡 kolaylaştırıcı kullanılan soru sayısı</span><span>⏳ yanlışlar testi bekleniyor · T 2/3 yanlışlar testi sonucu</span></div>
   </section>
 
   <section>
@@ -193,7 +193,7 @@ function topla(){
     if(!eski||new Date(r.guncelleme)>new Date(eski.guncelleme))k[r.tur]=r;
     if(new Date(r.guncelleme)>new Date(o.son||0)){o.son=r.guncelleme;o.ad=r.ad}}
 }
-const sinif=d=>d>=8?"g":d>=5?"y":"r";
+const sinif=(d,t)=>{const r=d/(t||10);return r>=.8?"g":r>=.5?"y":"r"};
 const isaret=a=>a?(a.dogru/a.toplam>=.8?"+":"-"):"";
 function tekrarHuc(k){
   if(!k||!k.ana)return"";const yan=(k.ana.detay||[]).filter(x=>!x.ilk).length;if(!yan)return"yanlış yok";
@@ -210,7 +210,7 @@ function ciz(){
   for(const [key,o] of ogr){h+=`<tr><td class="n">${esc(o.ad)}</td>`;
     for(const t of K){const k=o.k[t.kod];
       if(!k||!k.ana)h+=`<td class="c"><span class="cell e">–</span></td>`;
-      else h+=`<td class="c"><button class="cell ${sinif(k.ana.dogru)}" data-o="${esc(key)}" data-k="${esc(t.kod)}">${k.ana.dogru}/${k.ana.toplam} ${isaret(k.ana)}${k.ana.kolaylastirici?` · 💡${k.ana.kolaylastirici}`:""}<small>${esc(tekrarHuc(k))}</small></button></td>`}
+      else h+=`<td class="c"><button class="cell ${sinif(k.ana.dogru,k.ana.toplam)}" data-o="${esc(key)}" data-k="${esc(t.kod)}">${k.ana.dogru}/${k.ana.toplam} ${isaret(k.ana)}${k.ana.kolaylastirici?` · 💡${k.ana.kolaylastirici}`:""}<small>${esc(tekrarHuc(k))}</small></button></td>`}
     h+=`</tr>`}
   el("mx").innerHTML=h+"</tbody>";
 }
